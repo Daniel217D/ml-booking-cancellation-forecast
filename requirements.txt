@@ -1,0 +1,16 @@
+jupyter
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+seaborn>=0.13
+phik>=0.12
+scikit-learn>=1.6.1
+mlxtend
+optuna
+catboost
+xgboost
+shap
+python-dotenv>=1.0
+sqlalchemy
+nltk
+joblib
